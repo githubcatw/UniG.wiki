@@ -87,7 +87,7 @@ All per-key and zoned RGB keyboards support zones too.
 - G19/G19s
 
 ### Mice
-G300 (only supports red on/off, green on/off, blue on/off, or a combination of the three)
+- G300 (only supports red on/off, green on/off, blue on/off, or a combination of the three)
 
 ## Peripherals supporting monochrome lighting
 On these the highest value for R, G and B define the brightness (ex. `R=0, G=50, B=75` will result in the lighting brightness being 75%, since B > R and G, and B is 75)
