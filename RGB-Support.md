@@ -81,7 +81,7 @@ All per-key RGB keyboards support zones too, with the same mapping as G213.
 ## Peripherals supporting full RGB
 Full RGB is when a peripheral has only one huge zone.
 ### Keyboards
-All per-key and zoned RGB keyboards support zones too.
+All per-key and zoned RGB keyboards support full RGB too.
 - G510/G510s
 - G110 (ignores Green)
 - G19/G19s
