@@ -1,5 +1,6 @@
 ## Peripherals supporting per-key RGB
 ### Keyboards
+- G915 TKL/G913 TKL
 - G815/G813
 - G915/G913
 - PRO X
