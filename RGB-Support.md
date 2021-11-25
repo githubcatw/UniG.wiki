@@ -15,9 +15,10 @@
 
 ## Peripherals supporting zoned RGB
 ### Keyboards
-All per-key RGB keyboards support zones too, with the same mapping as G213.
 
 - G213
+
+  _This mapping also works for keyboards supporting per-key RGB._
 
   | ID | Name |
   |----|------|
@@ -80,7 +81,7 @@ All per-key RGB keyboards support zones too, with the same mapping as G213.
   | 3 | Rear right zone |
 
 ## Peripherals supporting full RGB
-Full RGB is when a peripheral has only one huge zone.
+Full RGB is when a peripheral has only one zone (e.g. for keyboards the zone covers the entire keyboard).
 ### Keyboards
 All per-key and zoned RGB keyboards support full RGB too.
 - G510/G510s
