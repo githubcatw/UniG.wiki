@@ -42,8 +42,8 @@ This list is based on Logitech's documentation.
 
   | ID | Name |
   |----|------|
-  | 0 | DPI indicator |
-  | 1 | Sides |
+  | 0 | Sides |
+  | 1 | Logo |
 
 - G403/G703
 
@@ -88,15 +88,28 @@ All per-key and zoned RGB keyboards support full RGB too.
 - G510/G510s
 - G110 (ignores Green)
 - G19/G19s
+- G13
 
 ### Mice
 - G300 (only supports red on/off, green on/off, blue on/off, or a combination of the three)
+- G600
 
 ## Peripherals supporting monochrome lighting
 On these the highest value for R, G and B define the brightness (ex. `R=0, G=50, B=75` will result in the lighting brightness being 75%, since B > R and G, and B is 75)
 ### Keyboards
+#### Per-key
+- G610 Orion Brown & Orion Red
+#### Full
 - G105/G105 Call of Duty
+#### 3 levels of brightness
 - G11
-- G13
 - G15 v2
 - G15 v1
+
+The level of brightness of these keyboards is determined by the color value (the highest of R, G and B as stated above):
+
+  | Color value | Level |
+  |----|------|
+  | < 33 | Off |
+  | 33-66 | Low |
+  | > 66 | High |
